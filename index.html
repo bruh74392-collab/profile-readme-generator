@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Developer Profile README Generator</title>
+  <meta name="description" content="A premium client-side GitHub profile README markdown generator with customizable badgfire selections and stats trackers.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Background Glows -->
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+
+  <div class="app-container">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="brand">
+        <div class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2C6.477 2 2 6.477 2 12C2 16.42 4.87 20.17 8.84 21.5C9.34 21.58 9.5 21.27 9.5 21.02C9.5 20.77 9.49 19.92 9.49 19.06C7 19.5 6.35 18.5 6.15 17.94C6.04 17.66 5.56 16.78 5.14 16.54C4.8 16.36 4.3 15.9 5.13 15.89C5.91 15.88 6.47 16.61 6.65 16.9C7.54 18.4 8.97 17.97 9.54 17.71C9.63 17.07 9.89 16.64 10.17 16.39C7.97 16.14 5.67 15.29 5.67 11.5C5.67 10.42 6.06 9.53 6.69 8.84C6.59 8.59 6.25 7.57 6.79 6.21C6.79 6.21 7.62 5.95 9.5 7.22C10.29 7 11.12 6.89 11.95 6.89C12.78 6.89 13.61 7 14.4 7.22C16.28 5.94 17.11 6.21 17.11 6.21C17.65 7.57 17.31 8.59 17.21 8.84C17.84 9.53 18.23 10.41 18.23 11.5C18.23 15.3 15.92 16.14 13.72 16.39C14.08 16.7 14.39 17.31 14.39 18.25C14.39 19.6 14.38 20.68 14.38 21.02C14.38 21.27 14.54 21.59 15.05 21.5C19.01 20.17 22 16.42 22 12C22 6.477 17.52 2 12 2Z"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <h1>Profile README Generator</h1>
+          <span class="version-badge">v1.0.0</span>
+        </div>
+      </div>
+      <p class="subtitle">Design beautiful GitHub profile Readme files, select tech badges, integrate visual stats charts, and export markdown.</p>
+      
+      <div class="header-actions">
+        <a href="https://github.com/bruh74392-collab/profile-readme-generator" target="_blank" class="github-btn" id="github-link">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12C2 16.42 4.87 20.17 8.84 21.5C9.34 21.58 9.5 21.27 9.5 21.02C9.5 20.77 9.49 19.92 9.49 19.06C7 19.5 6.35 18.5 6.15 17.94C6.04 17.66 5.56 16.78 5.14 16.54C4.8 16.36 4.3 15.9 5.13 15.89C5.91 15.88 6.47 16.61 6.65 16.9C7.54 18.4 8.97 17.97 9.54 17.71C9.63 17.07 9.89 16.64 10.17 16.39C7.97 16.14 5.67 15.29 5.67 11.5C5.67 10.42 6.06 9.53 6.69 8.84C6.59 8.59 6.25 7.57 6.79 6.21C6.79 6.21 7.62 5.95 9.5 7.22C10.29 7 11.12 6.89 11.95 6.89C12.78 6.89 13.61 7 14.4 7.22C16.28 5.94 17.11 6.21 17.11 6.21C17.65 7.57 17.31 8.59 17.21 8.84C17.84 9.53 18.23 10.41 18.23 11.5C18.23 15.3 15.92 16.14 13.72 16.39C14.08 16.7 14.39 17.31 14.39 18.25C14.39 19.6 14.38 20.68 14.38 21.02C14.38 21.27 14.54 21.59 15.05 21.5C19.01 20.17 22 16.42 22 12C22 6.477 17.52 2 12 2Z"/>
+          </svg>
+          Star on GitHub
+        </a>
+      </div>
+    </header>
+
+    <!-- Workspace Split -->
+    <main class="app-workspace">
+      <!-- Left Panel: Input forms -->
+      <section class="workspace-panel panel-left">
+        <!-- Section: Profile Intro -->
+        <div class="config-section">
+          <h2>1. Introduction Info</h2>
+          <div class="form-group">
+            <label for="inp-title">Greeting Title</label>
+            <input type="text" id="inp-title" value="Hi there, I'm Dayven! 👋">
+          </div>
+          <div class="form-group">
+            <label for="inp-subtitle">Subtitle Description</label>
+            <input type="text" id="inp-subtitle" value="A passionate frontend engineer building clean client-side utilities.">
+          </div>
+        </div>
+
+        <!-- Section: Social links -->
+        <div class="config-section">
+          <h2>2. Social & Accounts (Usernames)</h2>
+          <div class="grid-form">
+            <div class="form-group">
+              <label for="social-github">GitHub</label>
+              <input type="text" id="social-github" value="bruh74392-collab">
+            </div>
+            <div class="form-group">
+              <label for="social-twitter">Twitter (X)</label>
+              <input type="text" id="social-twitter" placeholder="Username">
+            </div>
+            <div class="form-group">
+              <label for="social-linkedin">LinkedIn</label>
+              <input type="text" id="social-linkedin" placeholder="Profile URL / Name">
+            </div>
+            <div class="form-group">
+              <label for="social-discord">Discord Invite</label>
+              <input type="text" id="social-discord" placeholder="Invite link">
+            </div>
+          </div>
+        </div>
+
+        <!-- Section: Badges Selection -->
+        <div class="config-section">
+          <h2>3. Tech Stack & Badges</h2>
+          <div class="tech-badges-grid">
+            <label class="badge-chip">
+              <input type="checkbox" name="tech" value="javascript" checked>
+              <span>JavaScript</span>
+            </label>
+            <label class="badge-chip">
+              <input type="checkbox" name="tech" value="typescript" checked>
+              <span>TypeScript</span>
+            </label>
+            <label class="badge-chip">
+              <input type="checkbox" name="tech" value="html5" checked>
+              <span>HTML5</span>
+            </label>
+            <label class="badge-chip">
+              <input type="checkbox" name="tech" value="css3" checked>
+              <span>CSS3</span>
+            </label>
+            <label class="badge-chip">
+              <input type="checkbox" name="tech" value="react" checked>
+              <span>React</span>
+            </label>
+            <label class="badge-chip">
+              <input type="checkbox" name="tech" value="vue">
+              <span>Vue.js</span>
+            </label>
+            <label class="badge-chip">
+              <input type="checkbox" name="tech" value="node" checked>
+              <span>Node.js</span>
+            </label>
+            <label class="badge-chip">
+              <input type="checkbox" name="tech" value="python" checked>
+              <span>Python</span>
+            </label>
+            <label class="badge-chip">
+              <input type="checkbox" name="tech" value="golang">
+              <span>Go</span>
+            </label>
+            <label class="badge-chip">
+              <input type="checkbox" name="tech" value="rust">
+              <span>Rust</span>
+            </label>
+            <label class="badge-chip">
+              <input type="checkbox" name="tech" value="docker">
+              <span>Docker</span>
+            </label>
+            <label class="badge-chip">
+              <input type="checkbox" name="tech" value="git" checked>
+              <span>Git</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Section: Stats Toggles -->
+        <div class="config-section">
+          <h2>4. Stats Options</h2>
+          <div class="checkbox-options">
+            <label class="checkbox-container">
+              <input type="checkbox" id="chk-show-stats" checked>
+              <span class="checkmark"></span>
+              Show GitHub Stats Card
+            </label>
+            <label class="checkbox-container">
+              <input type="checkbox" id="chk-show-languages" checked>
+              <span class="checkmark"></span>
+              Show Top Languages Card
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Panel: Output & copy -->
+      <section class="workspace-panel panel-right">
+        <div class="panel-header">
+          <h2>Compiled README.md Output</h2>
+          <button class="btn btn-primary btn-sm" id="btn-copy">
+            Copy Markdown
+          </button>
+        </div>
+
+        <div class="visual-viewport">
+          <pre><code id="markdown-output">Loading compiled profile markdown...</code></pre>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <p>Made with ❤️ for GitHub Star Farming. Runs completely client-side in your browser.</p>
+    </footer>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="copy-toast">Markdown copied to clipboard!</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
